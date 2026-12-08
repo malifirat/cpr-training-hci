@@ -15,17 +15,15 @@
   <div class="nav-shell wrap">
     <a class="wordmark" href="#top" aria-label="CPR Training Mannequin home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M4 18h8l3-8 6 16 4-8h7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CPR<span class="muted"> / </span>Training</span></a>
     <nav aria-label="Main navigation"><a href="#solution">Product</a><a href="#research">Research</a><a href="#process">Process</a><a href="#testing">Testing</a><a href="#team">Team</a></nav>
-    <a class="nav-cta" href="project-readme.html">Project README <span aria-hidden="true">↗</span></a>
   </div>
 </header>
 <main id="main">
   <section id="top" class="hero wrap">
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot"></span> OLIN HCI · FALL 2026</p>
-      <h1>CPR training for <span>different bodies.</span></h1>
-      <p class="hero-desc">A modular CPR training mannequin and digital feedback interface designed to make training more realistic, inclusive, and focused.</p>
-      <div class="hero-actions"><a class="button primary" href="#solution">Explore the prototype <span aria-hidden="true">↓</span></a><a class="button secondary" href="#process">See our design process</a></div>
-      <div class="hero-meta"><span>Human-computer interaction</span><span>Physical + digital design</span></div>
+      <h1>CPR training for different bodies.</h1>
+      <p class="hero-desc">We made a CPR training mannequin with removable body parts and a digital interface to help training feel more realistic and more inclusive.</p>
+      <div class="hero-actions"><a class="button primary" href="#solution">See the prototype <span aria-hidden="true">↓</span></a><a class="button secondary" href="#process">See the process</a></div>
     </div>
     <div class="hero-media">
       <!-- TODO: Replace clothed.webp with your best final photo of the entire system, or change this src to a new file. -->
@@ -33,10 +31,9 @@
       <div class="hero-inset"><img src="assets/electronics.webp" alt="Internal electronics of the CPR mannequin" width="1500" height="1125"><span>Sensor integration</span></div>
     </div>
   </section>
-  <div class="context-band"><div class="wrap context-grid"><div><span class="context-label">DESIGNED FOR</span><strong>EMT trainees</strong></div><div><span class="context-label">APPROACH</span><strong>Modularity + feedback</strong></div><div><span class="context-label">RESEARCH</span><strong>Interviews &amp; iterative testing</strong></div></div></div>
 
   <section id="solution" class="section wrap">
-    <div class="section-heading"><p class="eyebrow">01 / THE PRODUCT</p><h2>One mannequin.<br>Multiple body configurations.</h2><p>Our prototype builds on an existing CPR mannequin. Interchangeable components let trainees experience different body sizes and chest anatomies without requiring a separate mannequin for every configuration.</p></div>
+    <div class="section-heading"><p class="eyebrow">01 / THE PRODUCT</p><h2>One mannequin.<br>Different body setups.</h2><p>Our prototype uses an existing CPR mannequin. We added removable parts so trainees can practice on different body sizes and chest anatomies without needing multiple mannequins.</p></div>
     <div class="feature-layout">
       <figure class="feature-main"><img src="assets/side-extensions.webp" alt="Mannequin fitted with foam side extensions that widen its torso" width="1500" height="1125" loading="lazy"><figcaption><strong>Variable torso width</strong><span>Side extensions change the trainee's reach and positioning.</span></figcaption></figure>
       <div class="feature-stack">
@@ -47,7 +44,7 @@
     </div>
     <div class="split feature-feedback">
       <figure class="media-frame"><img src="assets/electronics.webp" alt="Opened mannequin showing the microcontroller, sensors, wiring and speaker" width="1500" height="1125" loading="lazy"><figcaption>High-fidelity electronics under development.</figcaption></figure>
-      <div class="feature-copy"><p class="eyebrow">SENSORS + SOFTWARE</p><h3>Feedback without losing focus.</h3><p>The system is designed to monitor hand placement, AED pad placement, and compression depth and rate. Visual and auditory feedback are intended to help trainees recognize mistakes and adjust their technique.</p><p>The interface is being developed in Python using NiceGUI. It is intended to support guided training and post-session review, alongside instructor feedback.</p><a class="text-link" href="project-readme.html">Read the technical overview <span aria-hidden="true">→</span></a></div>
+      <div class="feature-copy"><p class="eyebrow">SENSORS + SOFTWARE</p><h3>Feedback during training.</h3><p>The system is designed to monitor hand placement, AED pad placement, and compression depth and rate. Visual and auditory feedback are intended to help trainees recognize mistakes and adjust their technique.</p><p>The interface is being developed to guide trainees through the session and help them review mistakes afterward.</p></div>
     </div>
     <div class="demo-grid">
       <!-- TODO: Replace the following placeholder with a screenshot image or a video element. See README.md. -->
@@ -55,12 +52,12 @@
       <!-- TODO: Replace with final demo video and caption. -->
       <div id="final-demo" class="placeholder"><span class="placeholder-icon" aria-hidden="true">▷</span><strong>Prototype demonstration</strong><span>Final demo video to be added.</span></div>
     </div>
-    <p class="fine-print">Student prototype: not a certified CPR training device. Full sensor integration and measurement accuracy have not been validated in the supplied documentation.</p>
+    
   </section>
 
   <section id="research" class="section research-section">
     <div class="wrap">
-      <div class="section-heading"><p class="eyebrow">02 / NEEDFINDING</p><h2>Training doesn't always reflect real life.</h2><p>We began with informal conversations about EMT training and then conducted two interviews with current or former EMTs. Through storyboards, sensor-placement activities and early interface walkthroughs, we explored the gap between CPR training and real-world experience.</p></div>
+      <div class="section-heading"><p class="eyebrow">02 / NEEDFINDING</p><h2>Training does not always match real life.</h2><p>We started by learning about EMT training and talking with current or former EMTs. We used storyboards, sensor placement activities, and early interface walkthroughs to understand what current CPR training is missing.</p></div>
       <div class="research-grid">
         <figure class="media-frame research-photo"><img src="assets/brainstorming.webp" alt="Early team brainstorming board with grouped sticky notes" loading="lazy"><figcaption>Initial brainstorming and shared interests.</figcaption></figure>
         <!-- Review public-use consent before publishing these cropped interview images. No participant names or faces are included. -->
@@ -69,7 +66,7 @@
       </div>
       <div class="quote-grid"><blockquote><p>“I don't know how to do CPR on someone that's overweight or that's a woman.”</p><cite>— SS1, former EMT</cite></blockquote><blockquote><p>“And in the real world, there's a lot less certainty, I would say.”</p><cite>— SS2, EMT</cite></blockquote></div>
       <div class="hmw"><p class="eyebrow">OUR HOW MIGHT WE</p><h2>How might we help EMT trainees build confidence performing CPR on different bodies and in unpredictable situations through realistic, focused training?</h2></div>
-      <div class="section-heading needs-title"><h3>What we heard → How we responded</h3><p>Four needs guided our design, alongside the values of inclusivity, realism, clarity, and simplicity.</p></div>
+      <div class="section-heading needs-title"><h3>What we heard and what we changed</h3><p>These were the main needs that guided the project.</p></div>
       <div class="needs-grid">
         <article class="need"><span class="num">01</span><h4>Practice on different body types</h4><p>Interchangeable foam, side extensions, and breast attachments broaden the range of simulated bodies.</p></article>
         <article class="need"><span class="num">02</span><h4>Recognize and correct mistakes</h4><p>Sensor-based feedback and a review interface aim to support correction without unnecessary interruption.</p></article>
@@ -109,7 +106,7 @@
         <article><span class="tag">User control &amp; freedom</span><h3>Improve navigation.</h3><p>We prioritized clearer pause, restart and return-to-setup controls so instructors can manage sessions without confusing navigation.</p></article>
         <article><span class="tag">Value alignment &amp; inclusion</span><h3>Use more neutral language.</h3><p>Evaluators identified problematic body labels. The team chose to move toward descriptions of body size and attachments rather than judgmental terms or gender labels.</p></article>
       </div>
-      <div class="testing-later"><div><p class="eyebrow">LATER ENGAGEMENTS</p><h3>Testing the experience.</h3><p>In later sessions, we learned that the anatomical landmarks of the torso and the usefulness of the pulse-check interaction deserved further attention. These findings helped us refine the physical design and prioritize features.</p><p class="fine-print">Detailed results and final implementation status will be added after the team's evaluation documentation is complete.</p></div><!-- TODO: Replace with an approved later testing photo and caption. --><div class="placeholder" id="later-photo"><span class="placeholder-icon" aria-hidden="true">▣</span><strong>Later engagement photo</strong><span>Photo to be added.</span></div></div>
+      <div class="testing-later"><div><p class="eyebrow">LATER ENGAGEMENTS</p><h3>Testing the prototype.</h3><p>This photo works well for later engagement because it shows someone actually using the prototype during testing. In later sessions, we learned that the torso shape and landmarks still needed work, and that some features mattered more than others.</p><p>That feedback helped us focus on the parts of the design that would most improve training.</p></div><figure class="media-frame stage-photo" id="later-photo"><img src="assets/later-engagement.webp" alt="A participant using the CPR training prototype during a later engagement session" loading="lazy"><figcaption>Later engagement session with the prototype in use.</figcaption></figure></div>
       <!-- TODO: Replace with the final usability evaluation methods, actual findings, and resulting changes. -->
       <div class="pending" id="usability-results"><div><p class="eyebrow">FINAL USABILITY EVALUATION</p><h3>Results to be added.</h3><p>The final evaluation will document the tasks tested, participant observations, and improvements made in response to feedback.</p></div><span class="pending-label">Documentation pending</span></div>
     </div>
@@ -120,7 +117,7 @@
     <div class="reflection-grid"><article><h3>What we learned</h3><p>Early prototypes can generate meaningful feedback without being polished. Inclusivity and simplicity must be balanced, and feedback should support the task rather than overwhelm trainees.</p></article><article><h3>What we would do next</h3><p>Integrate hardware and software earlier, validate sensor accuracy across body configurations, and improve the representation of anatomical landmarks and human tissue.</p></article></div>
   </section>
 
-  <section id="team" class="team-section"><div class="wrap team-inner"><div><p class="eyebrow">06 / THE TEAM</p><h2>CPR Training Mannequin</h2><p>Olin HCI Fall 2026</p><div class="team-names"><span>Mehmet F.</span><span>Alex M.</span><span>Michaela F.</span></div></div><div class="team-links"><a class="button light" href="project-readme.html">Read the project README <span aria-hidden="true">↗</span></a><!-- TODO: Replace this non-clickable status with an actual public demo or code link when ready. --><span id="working-artifact" class="pending-link">Working interface link — pending</span></div></div></section>
+  <section id="team" class="team-section"><div class="wrap team-inner"><div><p class="eyebrow">06 / THE TEAM</p><h2>CPR Training Mannequin</h2><p>Olin HCI Fall 2026</p><div class="team-names"><span>Mehmet F.</span><span>Alex M.</span><span>Michaela F.</span></div></div><div class="team-links"><span id="working-artifact" class="pending-link">Add working interface link here later</span></div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap"><span>Olin College of Engineering · Human-Computer Interaction · Fall 2026</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
