@@ -243,3 +243,11 @@ blockquote p:last-child {
         max-height: 420px;
     }
 }
+
+/* Keep the two UI screenshots readable and uncropped. */
+.photos.ui-comparison { align-items: end; }
+.photos.ui-comparison img { height: 385px; object-fit: contain; background: white; }
+.final-ui img { max-width: 950px; margin: 0 auto; }
+@media (max-width: 700px) {
+    .photos.ui-comparison img { height: auto; max-height: none; }
+}
