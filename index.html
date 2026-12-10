@@ -1,124 +1,219 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An Olin HCI design project exploring more realistic and inclusive CPR training through a modular mannequin and a digital feedback interface.">
-  <meta name="theme-color" content="#f7f8f5">
-  <title>CPR Training Mannequin | Olin HCI</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPR Training Mannequin | Olin HCI</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="nav-shell wrap">
-    <a class="wordmark" href="#top" aria-label="CPR Training Mannequin home"><span class="mark" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M4 18h8l3-8 6 16 4-8h7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>CPR<span class="muted"> / </span>Training</span></a>
-    <nav aria-label="Main navigation"><a href="#solution">Product</a><a href="#research">Research</a><a href="#process">Process</a><a href="#testing">Testing</a><a href="#team">Team</a></nav>
-  </div>
-</header>
-<main id="main">
-  <section id="top" class="hero wrap">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> OLIN HCI · FALL 2026</p>
-      <h1>CPR training for different bodies.</h1>
-      <p class="hero-desc">We made a CPR training mannequin with removable body parts and a digital interface to help training feel more realistic and more inclusive.</p>
-      <div class="hero-actions"><a class="button primary" href="#solution">See the prototype <span aria-hidden="true">↓</span></a><a class="button secondary" href="#process">See the process</a></div>
-    </div>
-    <div class="hero-media">
-      <!-- TODO: Replace clothed.webp with your best final photo of the entire system, or change this src to a new file. -->
-      <figure class="hero-photo"><img src="assets/clothed.webp" alt="Our CPR mannequin with removable clothing fitted over its torso" width="619" height="464" fetchpriority="high"><figcaption><span>01 / PHYSICAL PROTOTYPE</span><span>Modular training mannequin</span></figcaption></figure>
-      <div class="hero-inset"><img src="assets/electronics.webp" alt="Internal electronics of the CPR mannequin" width="1500" height="1125"><span>Sensor integration</span></div>
-    </div>
-  </section>
+    <header>
+        <div class="container">
+            <h1>CPR Training Mannequin</h1>
+            <p>Olin HCI Fall 2026</p>
+            <nav aria-label="Page sections">
+                <a href="#overview">Overview</a>
+                <a href="#research">Needfinding</a>
+                <a href="#design">Design Process</a>
+                <a href="#testing">Testing</a>
+                <a href="#final">Final Prototype</a>
+                <a href="#team">Team</a>
+            </nav>
+        </div>
+    </header>
 
-  <section id="solution" class="section wrap">
-    <div class="section-heading"><p class="eyebrow">01 / THE PRODUCT</p><h2>One mannequin.<br>Different body setups.</h2><p>Our prototype uses an existing CPR mannequin. We added removable parts so trainees can practice on different body sizes and chest anatomies without needing multiple mannequins.</p></div>
-    <div class="feature-layout">
-      <figure class="feature-main"><img src="assets/side-extensions.webp" alt="Mannequin fitted with foam side extensions that widen its torso" width="1500" height="1125" loading="lazy"><figcaption><strong>Variable torso width</strong><span>Side extensions change the trainee's reach and positioning.</span></figcaption></figure>
-      <div class="feature-stack">
-        <figure class="feature-small"><img src="assets/breast-attachments.webp" alt="Mannequin with removable breast attachments" width="627" height="471" loading="lazy"><figcaption><strong>Different chest anatomies</strong><span>Removable breast attachments.</span></figcaption></figure>
-        <figure class="feature-small"><img src="assets/foam-layer.webp" alt="Yellow removable foam padding fitted to the torso" width="616" height="462" loading="lazy"><figcaption><strong>Removable padding</strong><span>Foam represents additional body tissue.</span></figcaption></figure>
-        <figure class="feature-small"><img src="assets/base-manikin.webp" alt="Base mannequin with open snap-fastened clothing" width="638" height="478" loading="lazy"><figcaption><strong>Removable clothing</strong><span>Practice exposing the chest during training.</span></figcaption></figure>
-      </div>
-    </div>
-    <div class="split feature-feedback">
-      <figure class="media-frame"><img src="assets/electronics.webp" alt="Opened mannequin showing the microcontroller, sensors, wiring and speaker" width="1500" height="1125" loading="lazy"><figcaption>High-fidelity electronics under development.</figcaption></figure>
-      <div class="feature-copy"><p class="eyebrow">SENSORS + SOFTWARE</p><h3>Feedback during training.</h3><p>The system is designed to monitor hand placement, AED pad placement, and compression depth and rate. Visual and auditory feedback are intended to help trainees recognize mistakes and adjust their technique.</p><p>The interface is being developed to guide trainees through the session and help them review mistakes afterward.</p></div>
-    </div>
-    <div class="demo-grid">
-      <!-- TODO: Replace the following placeholder with a screenshot image or a video element. See README.md. -->
-      <div id="final-ui" class="placeholder"><span class="placeholder-icon" aria-hidden="true">▣</span><strong>Final training interface</strong><span>Updated screenshots to be added.</span></div>
-      <!-- TODO: Replace with final demo video and caption. -->
-      <div id="final-demo" class="placeholder"><span class="placeholder-icon" aria-hidden="true">▷</span><strong>Prototype demonstration</strong><span>Final demo video to be added.</span></div>
-    </div>
-    
-  </section>
+    <main class="container">
+        <section id="overview">
+            <div class="intro">
+                <div>
+                    <h2>More realistic and inclusive CPR training</h2>
+                    <p>Our project is a CPR training mannequin with removable body attachments, sensors, and a digital interface. We want to help people practice CPR on different body types and receive feedback on their technique.</p>
+                    <p>We focused on EMT trainees during our research, but our prototype is intended for anyone learning CPR.</p>
+                </div>
+                <img class="intro-photo" src="assets/final-manikin.webp" alt="Our final CPR training mannequin with the removable clothing and electronics enclosure">
+            </div>
+        </section>
 
-  <section id="research" class="section research-section">
-    <div class="wrap">
-      <div class="section-heading"><p class="eyebrow">02 / NEEDFINDING</p><h2>Training does not always match real life.</h2><p>We started by learning about EMT training and talking with current or former EMTs. We used storyboards, sensor placement activities, and early interface walkthroughs to understand what current CPR training is missing.</p></div>
-      <div class="research-grid">
-        <figure class="media-frame research-photo"><img src="assets/brainstorming.webp" alt="Early team brainstorming board with grouped sticky notes" loading="lazy"><figcaption>Initial brainstorming and shared interests.</figcaption></figure>
-        <!-- Review public-use consent before publishing these cropped interview images. No participant names or faces are included. -->
-        <figure class="media-frame research-photo"><img src="assets/sensor-mapping.webp" alt="Hands placing markers on a mannequin to explore sensor locations" loading="lazy"><figcaption>Participatory sensor-placement activity.</figcaption></figure>
-        <figure class="media-frame research-photo"><img src="assets/compression-testing.webp" alt="Hands demonstrating compression placement on the mannequin" loading="lazy"><figcaption>Exploring hand placement during an initial engagement.</figcaption></figure>
-      </div>
-      <div class="quote-grid"><blockquote><p>“I don't know how to do CPR on someone that's overweight or that's a woman.”</p><cite>— SS1, former EMT</cite></blockquote><blockquote><p>“And in the real world, there's a lot less certainty, I would say.”</p><cite>— SS2, EMT</cite></blockquote></div>
-      <div class="hmw"><p class="eyebrow">OUR HOW MIGHT WE</p><h2>How might we help EMT trainees build confidence performing CPR on different bodies and in unpredictable situations through realistic, focused training?</h2></div>
-      <div class="section-heading needs-title"><h3>What we heard and what we changed</h3><p>These were the main needs that guided the project.</p></div>
-      <div class="needs-grid">
-        <article class="need"><span class="num">01</span><h4>Practice on different body types</h4><p>Interchangeable foam, side extensions, and breast attachments broaden the range of simulated bodies.</p></article>
-        <article class="need"><span class="num">02</span><h4>Recognize and correct mistakes</h4><p>Sensor-based feedback and a review interface aim to support correction without unnecessary interruption.</p></article>
-        <article class="need"><span class="num">03</span><h4>Experience more realistic situations</h4><p>Removable clothing and body variation introduce physical interactions absent from a standard mannequin. Realistic tissue behavior remains a limitation.</p></article>
-        <article class="need"><span class="num">04</span><h4>Keep training simple</h4><p>We prioritized torso features over interchangeable heads and designed reusable attachments around the existing mannequin.</p></article>
-      </div>
-    </div>
-  </section>
+        <section id="research">
+            <h2>Needfinding</h2>
+            <p>We started the semester by exploring our interests and eventually decided to focus on EMT training. After some initial research, we narrowed our project down to CPR training.</p>
+            <p>We interviewed two people with EMT experience to learn about the differences between CPR training and performing CPR in real life. We also asked them to give us feedback on our early prototypes.</p>
+            <div class="photos three">
+                <figure>
+                    <img src="assets/brainstorming.webp" alt="Our initial brainstorming activity" loading="lazy">
+                    <figcaption>Initial brainstorming</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/sensor-mapping.webp" alt="Participant placing markers for possible sensor locations" loading="lazy">
+                    <figcaption>Sensor placement activity</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/compression-testing.webp" alt="Participant demonstrating hand placement on the mannequin" loading="lazy">
+                    <figcaption>First round of engagements</figcaption>
+                </figure>
+            </div>
+            <p>Both participants talked about the lack of different body types in CPR training. They also explained how training does not prepare them for all the physical differences they experience in real situations.</p>
+            <blockquote>
+                <p>“I don't know how to do CPR on someone that's overweight or that's a woman.” — SS1</p>
+                <p>“And in the real world, there's a lot less certainty, I would say.” — SS2</p>
+            </blockquote>
 
-  <section id="process" class="section wrap">
-    <div class="section-heading"><p class="eyebrow">03 / DESIGN PROCESS</p><h2>From ideas to an integrated prototype.</h2><p>Each stage helped us explore a different question, from what matters to EMTs to how physical and digital interactions fit together.</p></div>
-    <div class="stage">
-      <div class="stage-head"><div class="stage-number">01</div><div><p class="eyebrow">LOW FIDELITY</p><h3>Explore the possibilities.</h3><p>Storyboards, a sensor body map, sewn modular pieces, and low-fidelity Figma screens let us test ideas before investing in a full-scale build.</p></div></div>
-      <div class="lo-grid"><figure class="media-frame illustration"><img src="assets/feedback-storyboard.webp" alt="Before-and-after storyboard exploring CPR feedback during training" loading="lazy"><figcaption>Feedback storyboard</figcaption></figure><figure class="media-frame illustration"><img src="assets/modularity-storyboard.webp" alt="Hand-drawn storyboard and sketches for interchangeable body components" loading="lazy"><figcaption>Modularity storyboard</figcaption></figure><figure class="media-frame"><img src="assets/fabric-components.webp" alt="Small sewn fabric shapes used to explore body configurations" loading="lazy"><figcaption>Physical modularity mockup</figcaption></figure></div>
-      <div class="insight"><span>WHAT CHANGED</span><p>Both initial participants emphasized overall torso size and chest anatomy. We shifted away from small interchangeable body parts and toward a simpler torso-focused design. Feedback also moved toward correction without forcing a trainee to stop and restart.</p></div>
-    </div>
-    <div class="stage">
-      <div class="stage-head"><div class="stage-number">02</div><div><p class="eyebrow">MEDIUM FIDELITY</p><h3>Connect the interactions.</h3><p>We added removable layers to an existing mannequin and expanded our Figma prototype to cover setup, training, pausing, and mistake review. A Wizard of Oz approach helped us evaluate interactions before full integration.</p></div></div>
-      <figure class="media-frame figma-frame"><img src="assets/figma-training.webp" alt="Medium-fidelity Figma task flow with correct, incorrect, and paused training states" loading="lazy"><figcaption>Training flow: feedback, self-correction, and instructor intervention.</figcaption></figure>
-      <div class="two-grid"><figure class="media-frame figma-frame"><img src="assets/figma-setup.webp" alt="Figma task flow for mannequin connection and torso configuration" loading="lazy"><figcaption>Setup and connection flow.</figcaption></figure><figure class="media-frame figma-frame"><img src="assets/figma-summary.webp" alt="Figma task flow for reviewing mistakes and the training summary" loading="lazy"><figcaption>Performance review flow.</figcaption></figure></div>
-      <div class="insight"><span>WHAT CHANGED</span><p>Later feedback revealed that the flat foam layer obscured anatomical landmarks. We recognized that changing body size was not enough; the physical model also needed cues for hand placement.</p></div>
-    </div>
-    <div class="stage">
-      <div class="stage-head"><div class="stage-number">03</div><div><p class="eyebrow">HIGH FIDELITY</p><h3>Bring hardware and software together.</h3><p>We developed side extensions, worked on integrating sensors into the mannequin, and moved from a Figma simulation to a functional software interface using Python and NiceGUI.</p></div></div>
-      <div class="two-grid"><figure class="media-frame stage-photo"><img src="assets/side-extensions.webp" alt="Wider torso configuration using additional foam side extensions" loading="lazy"><figcaption>Expanded modular body configuration.</figcaption></figure><figure class="media-frame stage-photo"><img src="assets/electronics.webp" alt="Electronics and sensors fitted inside the mannequin" loading="lazy"><figcaption>Hardware and sensor integration.</figcaption></figure></div>
-      <div class="insight"><span>WHAT CHANGED</span><p>Later engagements suggested that simulating a physical pulse was less important than detecting correct pulse-check placement. We moved away from the vibration motor and prioritized feedback tied directly to training actions.</p></div>
-    </div>
-  </section>
+            <h3>How Might We</h3>
+            <p class="hmw">How might we help EMT trainees build confidence performing CPR on different bodies and in unpredictable situations through realistic, focused training?</p>
 
-  <section id="testing" class="section testing-section">
-    <div class="wrap">
-      <div class="section-heading"><p class="eyebrow">04 / EVALUATION &amp; ITERATION</p><h2>Feedback shaped our decisions.</h2><p>We used peer heuristic evaluations and participant engagements to examine how trainees and instructors would interact with the prototype.</p></div>
-      <div class="metrics"><div><strong>4</strong><span>Peer evaluators</span></div><div><strong>36</strong><span>Recorded heuristic findings</span></div><div><strong>22</strong><span>Identified by only one evaluator</span></div></div>
-      <p class="fine-print">Counts are from the team heuristic evaluation; one finding was rated severity 0 by the team.</p>
-      <div class="evaluation-grid">
-        <article><span class="tag">Visibility of system status</span><h3>Make feedback meaningful.</h3><p>Evaluators noted that the interface could display a “Correct” state before an action. The team proposed a neutral start state followed by sensor-driven feedback.</p></article>
-        <article><span class="tag">User control &amp; freedom</span><h3>Improve navigation.</h3><p>We prioritized clearer pause, restart and return-to-setup controls so instructors can manage sessions without confusing navigation.</p></article>
-        <article><span class="tag">Value alignment &amp; inclusion</span><h3>Use more neutral language.</h3><p>Evaluators identified problematic body labels. The team chose to move toward descriptions of body size and attachments rather than judgmental terms or gender labels.</p></article>
-      </div>
-      <div class="testing-later"><div><p class="eyebrow">LATER ENGAGEMENTS</p><h3>Testing the prototype.</h3><p>This photo works well for later engagement because it shows someone actually using the prototype during testing. In later sessions, we learned that the torso shape and landmarks still needed work, and that some features mattered more than others.</p><p>That feedback helped us focus on the parts of the design that would most improve training.</p></div><figure class="media-frame stage-photo" id="later-photo"><img src="assets/later-engagement.webp" alt="A participant using the CPR training prototype during a later engagement session" loading="lazy"><figcaption>Later engagement session with the prototype in use.</figcaption></figure></div>
-      <!-- TODO: Replace with the final usability evaluation methods, actual findings, and resulting changes. -->
-      <div class="pending" id="usability-results"><div><p class="eyebrow">FINAL USABILITY EVALUATION</p><h3>Results to be added.</h3><p>The final evaluation will document the tasks tested, participant observations, and improvements made in response to feedback.</p></div><span class="pending-label">Documentation pending</span></div>
-    </div>
-  </section>
+            <h3>User Needs</h3>
+            <ul>
+                <li><strong>Practice on different body types:</strong> We added removable foam padding, side extensions, and breast attachments.</li>
+                <li><strong>Recognize and correct mistakes:</strong> We designed a system that uses sensors and provides feedback during training.</li>
+                <li><strong>More realistic training:</strong> We included different body configurations and removable clothing so trainees can practice accessing the chest.</li>
+                <li><strong>Simple and efficient training:</strong> We focused on the torso and made the attachments easy to remove and replace.</li>
+            </ul>
+            <p>Our main values were inclusivity, realism, clarity, and simplicity. We wanted to give trainees useful feedback without distracting them from performing CPR.</p>
+        </section>
 
-  <section id="reflection" class="section wrap reflection">
-    <div class="section-heading"><p class="eyebrow">05 / REFLECTION</p><h2>Designing for people, not assumptions.</h2><p>This project taught us that fidelity should match the question being tested, and that user feedback can change the importance of a feature. Combining physical and digital interactions requires both engineering and thoughtful interface design.</p></div>
-    <div class="reflection-grid"><article><h3>What we learned</h3><p>Early prototypes can generate meaningful feedback without being polished. Inclusivity and simplicity must be balanced, and feedback should support the task rather than overwhelm trainees.</p></article><article><h3>What we would do next</h3><p>Integrate hardware and software earlier, validate sensor accuracy across body configurations, and improve the representation of anatomical landmarks and human tissue.</p></article></div>
-  </section>
+        <section id="design">
+            <h2>Design Process</h2>
+            <h3>Low-Fidelity Prototype</h3>
+            <p>We explored three main concepts: modular body components, sensors, and a digital interface. We made storyboards and small fabric components to show how the mannequin could be changed to represent different bodies.</p>
+            <div class="photos three sketches">
+                <figure>
+                    <img src="assets/feedback-storyboard.webp" alt="Low-fidelity storyboard about feedback during CPR training" loading="lazy">
+                    <figcaption>Sensor feedback storyboard</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/modularity-storyboard.webp" alt="Sketches for a modular CPR mannequin" loading="lazy">
+                    <figcaption>Modularity storyboard</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/fabric-components.webp" alt="Small sewn fabric pieces representing different body components" loading="lazy">
+                    <figcaption>Modular body components</figcaption>
+                </figure>
+            </div>
+            <p>After our first engagements, we decided to focus on changing the overall torso instead of having many small interchangeable parts. We also learned that the interface should help trainees correct mistakes without unnecessarily stopping compressions.</p>
+            <p class="todo">Pictures of the low-fidelity UI</p>
 
-  <section id="team" class="team-section"><div class="wrap team-inner"><div><p class="eyebrow">06 / THE TEAM</p><h2>CPR Training Mannequin</h2><p>Olin HCI Fall 2026</p><div class="team-names"><span>Mehmet F.</span><span>Alex M.</span><span>Michaela F.</span></div></div><div class="team-links"><span id="working-artifact" class="pending-link">Add working interface link here later</span></div></div></section>
-</main>
-<footer class="site-footer"><div class="wrap"><span>Olin College of Engineering · Human-Computer Interaction · Fall 2026</span><a href="#top">Back to top ↑</a></div></footer>
+            <h3>Medium-Fidelity Prototype</h3>
+            <p>We decided to build on an existing CPR mannequin instead of making a new one. We used removable foam padding, breast attachments, and clothing to represent different bodies.</p>
+            <div class="photos two">
+                <figure>
+                    <img src="assets/foam-layer.webp" alt="Mannequin with its removable foam layer attached" loading="lazy">
+                    <figcaption>Foam torso</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/breast-attachments.webp" alt="Mannequin with removable breast attachments" loading="lazy">
+                    <figcaption>Breast attachments</figcaption>
+                </figure>
+            </div>
+            <p>We also developed our Figma prototype to include setting up the mannequin, completing a training session, and reviewing mistakes. We used a Wizard of Oz approach to test some interactions before the sensors and the interface were fully connected.</p>
+            <figure class="wide-figure">
+                <img src="assets/figma-training.webp" alt="Figma task flow showing training and feedback screens" loading="lazy">
+                <figcaption>Training task flow</figcaption>
+            </figure>
+            <div class="photos two flows">
+                <figure>
+                    <img src="assets/figma-setup.webp" alt="Medium-fidelity setup task flow" loading="lazy">
+                    <figcaption>Setting up the mannequin</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/figma-summary.webp" alt="Medium-fidelity performance summary task flow" loading="lazy">
+                    <figcaption>Reviewing performance</figcaption>
+                </figure>
+            </div>
+            <p>During testing, we learned that the foam covered some of the anatomical landmarks that trainees use to find the correct hand placement. We realized that we needed to consider the shape of the torso, not just its size.</p>
+
+            <h3>High-Fidelity Prototype</h3>
+            <p>During high fidelity, we added side extensions to make the mannequin wider, worked on integrating the sensors, and started developing the training interface using Python and NiceGUI instead of Figma.</p>
+            <div class="photos two">
+                <figure>
+                    <img src="assets/side-extensions.webp" alt="Mannequin with additional foam padding on its sides" loading="lazy">
+                    <figcaption>Side extensions</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/electronics.webp" alt="Sensors and electronics inside the mannequin" loading="lazy">
+                    <figcaption>Sensors and electronics</figcaption>
+                </figure>
+            </div>
+            <p>We had to reconsider some of our initial ideas while integrating the hardware and software. For example, after receiving more feedback, we moved away from simulating a pulse with a vibration motor and focused on detecting the location of the pulse check instead.</p>
+        </section>
+
+        <section id="testing">
+            <h2>Testing and Evaluation</h2>
+            <h3>Heuristic Evaluation</h3>
+            <p>Four classmates evaluated our medium-fidelity prototype and identified 36 findings. Some of the main issues were related to system status, user control, and consistency. We decided to prioritize the following changes:</p>
+            <ul>
+                <li>Make it easier to pause, restart, and return to the setup screen.</li>
+                <li>Make the torso selection clearer and use more neutral language for different bodies.</li>
+                <li>Show a neutral screen before giving correct or incorrect feedback.</li>
+                <li>Improve error messages and the consistency of the interface.</li>
+            </ul>
+            <p>We decided not to implement every suggestion because some features, such as a timer during training, did not align with what we heard from our interviews.</p>
+            <p class="todo">Before and after pictures of the UI</p>
+
+            <h3>Later Engagements</h3>
+            <div class="engagement">
+                <figure>
+                    <img src="assets/later-engagement.webp" alt="Participant performing chest compressions on our prototype" loading="lazy">
+                    <figcaption>Testing the mannequin</figcaption>
+                </figure>
+                <div>
+                    <p>During our later engagements, we learned that our foam torso did not have enough anatomical detail for trainees to find the correct hand placement. We also learned that simulating an actual pulse was less important for our training scenario than detecting whether trainees were checking in the right location.</p>
+                    <p>This helped us decide to focus on the pulse-check sensor instead of using a vibration motor.</p>
+                </div>
+            </div>
+
+            <h3>Usability Testing</h3>
+            <p>We tested two versions of our high-fidelity prototype with five participants on December 4, 7, and 8. Three had no previous CPR training, and two had some previous training. Due to limited access to EMTs, we tested with people outside our original people group.</p>
+            <p>Each participant completed two or three rounds of a simulated CPR training session and reviewed their mistakes after each round. We wanted to see if participants could learn the procedure through repeated practice and understand the audio and visual feedback without constantly looking at the screen.</p>
+            <h3>What We Learned</h3>
+            <ul>
+                <li>Four out of five participants felt that they understood CPR better after practicing.</li>
+                <li>Participants became faster with practice. One participant's time decreased from 2:40 to 1:40 and then 1:10 across three rounds.</li>
+                <li>Three participants completed the third round with the screen turned away and only audio feedback, making zero or one error in the simulated task.</li>
+                <li>All five participants responded appropriately to the error and progression sounds, although some did not consciously notice the sounds.</li>
+                <li>All five participants had trouble with the timing of instructions and the pulse-check sensor. Three were confused by the missing AED pads, and two became too focused on the screen.</li>
+                <li>Three participants recognized the value of practicing clothing removal, and two appreciated the inclusion of female anatomy.</li>
+            </ul>
+            <h3>Changes After Testing</h3>
+            <p>Between the first and second iterations, we replaced the pulse-check video with an image showing where to place the fingers, added a sound for moving to the next step, and increased the time for the breathing check and clothing removal from 5 to 10 seconds.</p>
+            <p>For our next iteration, we would add training AED pads, reconsider the AED interaction, make the breast attachments look more realistic, and adjust the timing of the positioning instructions.</p>
+            <p>Our testing gave us useful feedback on usability, but we would need to test with EMT trainees to better understand how well the prototype works in its intended training environment.</p>
+            <p class="todo">Pictures from usability testing</p>
+        </section>
+
+        <section id="final">
+            <h2>Final Prototype</h2>
+            <p>Our prototype consists of a physical CPR mannequin and a digital training interface. The mannequin can be changed to represent different body sizes and chest anatomies without needing multiple mannequins.</p>
+            <div class="photos two">
+                <figure>
+                    <img src="assets/final-manikin.webp" alt="Final assembled mannequin with clothing and electronics enclosure" loading="lazy">
+                    <figcaption>Final mannequin with clothing attached</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/final-components.webp" alt="Base mannequin, electronics enclosure, removable clothing, torso foam and breast attachments laid out separately" loading="lazy">
+                    <figcaption>Removable components of the mannequin</figcaption>
+                </figure>
+            </div>
+            <h3>Digital Interface and Sensors</h3>
+            <p>The system is designed to detect AED pad placement, pulse-check placement, and compression rate, depth, and hand placement. The interface is designed to provide visual and audio feedback and allow trainees to review their performance after training.</p>
+            <p>We tested the interface and its feedback with participants and made changes between the two iterations. The foam attachments are still a simplified representation of different body types, and the accuracy of the sensors and the physical model would need further testing.</p>
+            <p class="todo">Pictures of the final prototype with the interface</p>
+            <p class="todo">Pictures of the final UI</p>
+            <p class="todo">Final demonstration video</p>
+            <p><a href="https://github.com/HCI-CPR-Dummy/Modular_CPR_Dummy/tree/main">GitHub repository and instructions for running the interface</a></p>
+            <p>The repository includes the version of the interface used in our second prototype iteration.</p>
+        </section>
+
+        <section id="reflection">
+            <h2>Reflection</h2>
+            <p>Throughout this project, we learned the importance of testing our ideas with users before spending too much time developing them. We also learned how the physical and digital parts of a product can work together to improve the user experience.</p>
+            <p>If we were to continue this project, we would improve the anatomical accuracy of the mannequin and test how accurately the sensors work with different body configurations. If we were to start again, we would try to integrate the hardware and software earlier.</p>
+        </section>
+
+        <section id="team">
+            <h2>Team</h2>
+            <p>Mehmet F., Alex M., and Michaela F.</p>
+            <p>Olin HCI Fall 2026</p>
+        </section>
+    </main>
 </body>
 </html>
