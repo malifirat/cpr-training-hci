@@ -178,9 +178,10 @@ blockquote p:last-child {
     width: 100%;
 }
 
-/* Plain text reminders for content that has not been added yet. */
-.todo {
-    color: #555;
+/* Highlight missing content until it is ready to replace. */
+.todo mark {
+    background: #fff19a;
+    color: #222;
 }
 
 #team {
